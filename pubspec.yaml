@@ -1,0 +1,65 @@
+name: habit_tracker
+description: "Habit Tracker Fitness — track habits, workouts and streaks."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Local database
+  drift: ^2.22.1
+  sqlite3_flutter_libs: ^0.5.24
+
+  # Payments (RevenueCat)
+  purchases_flutter: ^10.0.1
+
+  # Notifications
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4
+
+  # Charts & animations
+  fl_chart: ^0.70.2
+  flutter_animate: ^4.5.2
+
+  # Home screen widget
+  home_widget: ^0.7.0
+
+  # Health integration
+  health: ^11.1.0
+
+  # Utilities
+  uuid: ^4.5.1
+  intl: ^0.19.0
+  shared_preferences: ^2.3.5
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code generation
+  build_runner: ^2.4.14
+  drift_dev: ^2.22.1
+  riverpod_generator: ^2.6.1
+
+  # Linting
+  flutter_lints: ^5.0.0
+  custom_lint: ^0.7.4
+  riverpod_lint: ^2.6.1
+
+  # Testing
+  mockito: ^5.4.5
+
+flutter:
+  uses-material-design: true
